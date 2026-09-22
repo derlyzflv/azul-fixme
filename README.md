@@ -1,4 +1,4 @@
-# Albergue de Perritos - API (fixme 2)
+# Albergue de Perritos - API (fixme)
 
 API REST hecha con NestJS + Prisma + PostgreSQL, con autenticación JWT y un
 CRUD para 3 tablas: usuarios, perros y adopciones.
@@ -25,7 +25,7 @@ CRUD para 3 tablas: usuarios, perros y adopciones.
    PostgreSQL local. Ajústalas si tu base de datos usa otras:
 
    ```
-   DATABASE_URL="postgresql://postgres:postgres@localhost:5432/perritos_fixme_2?schema=public"
+   DATABASE_URL="postgresql://postgres:postgres@localhost:5432/perritos_fixme?schema=public"
    JWT_SECRET="cambia-este-secreto"
    ```
 

@@ -1,5 +1,5 @@
 {
-  "name": "api-perritos-fixme-2",
+  "name": "api-perritos-fixme",
   "version": "0.0.1",
   "description": "API del albergue de perritos con NestJS + Prisma + JWT. Repositorio de practica: la mayoria de los errores son de LOGICA, sin comentarios que los delaten.",
   "author": "",
