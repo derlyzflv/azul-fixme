@@ -32,7 +32,7 @@ export class PerrosController {
   }
 
   // Rol: ADMIN
-  @UseGuards(RolesGuard, JwtAuthGuard)
+  @UseGuards(JwtAuthGuard, RolesGuard)
   @Roles('ADMIN')
   @Post()
   create(@Body() createPerroDto: CreatePerroDto) {
@@ -40,7 +40,7 @@ export class PerrosController {
   }
 
   // Rol: ADMIN
-  @UseGuards(RolesGuard, JwtAuthGuard)
+  @UseGuards(JwtAuthGuard, RolesGuard)
   @Roles('ADMIN')
   @Patch(':id')
   update(
