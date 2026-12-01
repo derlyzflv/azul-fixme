@@ -23,9 +23,9 @@ export class AdopcionesController {
   constructor(private readonly adopcionesService: AdopcionesService) { }
 
   // Rol: ADMIN
+  @Get()
   @UseGuards(RolesGuard)
   @Roles('ADMIN')
-  @Get()
   findAll() {
     return this.adopcionesService.findAll();
   }
@@ -43,15 +43,15 @@ export class AdopcionesController {
     @Body() createAdopcionDto: CreateAdopcionDto,
   ) {
     return this.adopcionesService.create(
-      createAdopcionDto.perroId,
+      user.id,
       createAdopcionDto,
     );
   }
 
   // Rol: ADMIN
+  @Patch(':id')
   @UseGuards(RolesGuard)
   @Roles('ADMIN')
-  @Patch(':id')
   update(
     @Param('id', ParseIntPipe) id: number,
     @Body() updateAdopcionDto: UpdateAdopcionDto,
