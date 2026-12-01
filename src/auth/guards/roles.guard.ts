@@ -9,7 +9,7 @@ import { ROLES_KEY } from '../decorators/roles.decorator.js';
 
 @Injectable()
 export class RolesGuard implements CanActivate {
-  constructor(private readonly reflector: Reflector) {}
+  constructor(private readonly reflector: Reflector) { }
 
   canActivate(context: ExecutionContext): boolean {
     const requiredRoles = this.reflector.getAllAndOverride<string[]>(
@@ -24,7 +24,7 @@ export class RolesGuard implements CanActivate {
     const { user } = context.switchToHttp().getRequest();
     const hasRole = requiredRoles.includes(user?.role);
 
-    if (hasRole) {
+    if (!hasRole) {
       throw new ForbiddenException(
         'No tienes permisos para realizar esta acción',
       );
