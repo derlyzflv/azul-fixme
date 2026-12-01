@@ -1,7 +1,7 @@
-import { IsOptional, IsString } from 'class-validator';
+import { IsNumber, IsOptional, IsString } from 'class-validator';
 
 export class CreateAdopcionDto {
-  @IsString()
+  @IsNumber()
   perroId: number;
 
   @IsOptional()
